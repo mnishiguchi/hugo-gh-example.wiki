@@ -3,10 +3,12 @@ Welcome to the hugo-gh-example wiki!
 ## Stylesheets
 
 - `site/assets/scss/main.scss` is compiled to a single `.css` file at the build time.
+- the build result is automatically linked in the HTML `head` tag.
 
 ## JavaScript
 
 - `site/assets/js/main.js` is compiled to a single `.js` file at the build time.
+- the build result is automatically linked in the HTML `head` tag.
 
 ## Data files
 
@@ -16,4 +18,3 @@ Welcome to the hugo-gh-example wiki!
 <!-- In a layout file -->
 {{ partial "site-data" . }}
 ```
-
