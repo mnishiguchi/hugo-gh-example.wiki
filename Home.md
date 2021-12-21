@@ -1,0 +1,19 @@
+Welcome to the hugo-gh-example wiki!
+
+## Stylesheets
+
+- `site/assets/scss/main.scss` is compiled to a single `.css` file at the build time.
+
+## JavaScript
+
+- `site/assets/js/main.js` is compiled to a single `.js` file at the build time.
+
+## Data files
+
+- all the data files (`.json` or `.yaml`) in the `site/data` directory can be available as `window.siteData` from our JavaScript code by using the `site-data` partial template.
+
+```html
+<!-- In a layout file -->
+{{ partial "site-data" . }}
+```
+
